@@ -163,7 +163,7 @@
 
 ## 全局
 
-***智能信号灯-交通流疏导控制系统**：*
+**智能信号灯-交通流疏导控制系统**
 
 - 自动：采用一系列的方案进行相关的车流量引导。
   - 信号灯引导：通过改变信号灯时长
@@ -212,25 +212,13 @@
 - 按需求进行作品的完成
 - 相关的创新点
 
-如果图片显示不出来直接点链接：
-![image-20211128194639162](https://github.com/Team-WithoutName/.github/tree/master/image/saiti.jpg)
+![赛题说明](../image/saiti.jpg)
 
-![saiti](https://user-images.githubusercontent.com/73021377/143800560-bf1eb6a7-0375-40c8-80cd-1caab7f2fb20.jpg)
+![初赛说明](../image/chusai.png)
 
+![决赛说明](../image/juesai.png)
 
-![image-2021112819450452](https://github.com/Team-WithoutName/.github/tree/master/image/chusai.png)
-
-![chusai](https://user-images.githubusercontent.com/73021377/143800561-f2f5036c-4dfa-4cc1-b61f-2636b6183a62.png)
-
-
-![image-2021112819482011](https://github.com/Team-WithoutName/.github/tree/master/image/juesai.png)
-
-![juesai](https://user-images.githubusercontent.com/73021377/143800565-9f04fac5-1c3e-451f-a090-54be1807600a.png)
-
-![image-20211128195022789](https://github.com/Team-WithoutName/.github/tree/master/image/time.png)
-
-![time](https://user-images.githubusercontent.com/73021377/143800566-bf9d4c6c-277f-4e65-b6ac-b0272c7e4f4b.png)
-
+![比赛时间安排](../image/time.png)
 
 ## Github 的使用
 
@@ -252,7 +240,7 @@
 - 有经验的学长
 
 
-  ## 未来规划
+## 未来规划
 
   一周一次腾讯会议，每个人介绍一下一周内的学习情况。
 
